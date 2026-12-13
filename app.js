@@ -109,7 +109,7 @@
         io.unobserve(t);
       });
     }, { rootMargin: "0px 0px -14% 0px", threshold: 0 });
-    var sel = ".ch:not(.hero) .beat, .ch:not(.hero) [data-split], .ch:not(.hero) .polaroid, .ch:not(.hero) .chap, .ch:not(.hero) .eyebrow, .tl li, .card";
+    var sel = ".ch:not(.hero) .beat, .ch:not(.hero) [data-split], .ch:not(.hero) .polaroid, .ch:not(.hero) .chap, .ch:not(.hero) .eyebrow, .tl li";
     [].forEach.call(d.querySelectorAll(sel), function (e) { io.observe(e); });
     var hero = d.querySelector(".hero");
     requestAnimationFrame(function () { requestAnimationFrame(function () {
