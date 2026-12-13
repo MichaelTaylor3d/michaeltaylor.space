@@ -12,11 +12,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap"><a class="mark" href="./">Michael Taylor</a><nav><a href="#about">About</a><a href="#values">Values</a><a href="#work">Work</a></nav></div></header>
+<header><div class="wrap"><a class="mark" href="./">Michael Taylor</a><nav><a href="#about">About</a><a href="#driven">Drive</a><a href="#career">Career</a><a href="#work">Work</a></nav></div></header>
 <main>
-<div class="hero"><div class="wrap">
+<div class="hero"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
   <div class="monogram" aria-hidden="true">M</div>
-  <h1>Hi, I'm Michael.</h1>
+  <h1>Hi, I'm Michael. <span class="wave" aria-hidden="true">👋</span></h1>
   <p>A father, a builder, and someone who shows up for the people in his life. This is a little corner of the internet about who I am, what I care about, and what I spend my time making.</p>
 </div></div>
 
@@ -30,12 +30,42 @@
 <section id="values"><div class="wrap">
   <div class="eyebrow">What I value</div>
   <h2>The things I try to live by</h2>
-  <div class="values">
+  <div class="values reveal-group">
     <div class="card"><h3>Family</h3><p>Being a present, loving father is at the center of everything else.</p></div>
     <div class="card"><h3>Care</h3><p>Looking after the people around me, and showing it in small, everyday ways.</p></div>
     <div class="card"><h3>Growth</h3><p>Owning my mistakes and working to improve myself every day.</p></div>
     <div class="card"><h3>Building</h3><p>Making things that are useful, well made, and built to last.</p></div>
   </div>
+</div></section>
+
+
+<section id="driven"><div class="wrap">
+  <div class="eyebrow">What drives me</div>
+  <h2>I don't know how to give up.</h2>
+  <p>I'm very driven and very goal oriented. When I commit to something, I put everything I have into it, whether that's a hard engineering problem, a company I'm building, or the people I love.</p>
+  <p>That stubborn streak is behind most of what I'm proudest of. It's also why, when I get something wrong, I keep working until I get it right.</p>
+</div></section>
+
+<section id="career"><div class="wrap">
+  <div class="eyebrow">Career</div>
+  <h2>Twenty years of building things that matter</h2>
+  <p>I've spent more than two decades writing software, and I've been lucky to work on systems that real people depend on.</p>
+  <div class="stats reveal">
+    <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>years building software</span></div>
+    <div class="stat"><b data-count="100000" data-suffix="+">100,000+</b><span>disability cases on a federal system I helped build</span></div>
+    <div class="stat"><b data-count="2" data-prefix="$" data-suffix="M+">$2M+</b><span>in GPU infrastructure deployed at a company I co-founded</span></div>
+    <div class="stat"><b data-count="1" data-prefix="$" data-suffix="M+">$1M+</b><span>revenue in that company's first year</span></div>
+  </div>
+  <ul class="wins">
+    <li class="reveal"><b>Department of Homeland Security.</b> Built simulation tools used to analyze US border crossings and ports of entry.</li>
+    <li class="reveal"><b>Social Security Administration.</b> Core engineer on the system that processes disability cases nationwide.</li>
+    <li class="reveal"><b>World Bank.</b> Lead architect of a carbon registry the World Bank adopted.</li>
+    <li class="reveal"><b>Founder.</b> Started my own consulting company in 2018, and later co-founded Pantheon Compute, a GPU cloud with 940+ graphics cards.</li>
+    <li class="reveal"><b>Chief Technology Officer.</b> Led engineering at Silicon Network and brought AI-first development to the whole team.</li>
+    <li class="reveal"><b>Inventor.</b> Created the DIG Protocol, a decentralized network for hosting apps and data.</li>
+    <li class="reveal"><b>Award winner.</b> Built the app that won Best App in Baltimore in 2013.</li>
+  </ul>
+  <p style="margin-top:18px">The full story is at <a href="https://michaeltaylor.dev">michaeltaylor.dev</a>.</p>
 </div></section>
 
 <section id="interests"><div class="wrap">
@@ -61,6 +91,7 @@
   <blockquote>Sometimes I make mistakes, but I work to improve myself every day.</blockquote>
 </div></section>
 </main>
+<script src="app.js" defer></script>
 <footer><div class="wrap">© 2026 Michael Taylor</div></footer>
 </body>
 </html>

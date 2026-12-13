@@ -33,3 +33,36 @@ footer{padding:40px 0 56px;color:var(--muted);font-size:14.5px;border-top:1px so
 @media(max-width:560px){.values{grid-template-columns:1fr}nav a{margin-left:14px}.links a{flex-direction:column;gap:2px}.links .d{text-align:left}}
 @media(prefers-reduced-motion:no-preference){.hero>*{animation:rise .7s ease both}.hero>*:nth-child(2){animation-delay:.08s}.hero>*:nth-child(3){animation-delay:.16s}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* --- playful layer --- */
+.hero{position:relative;overflow:hidden}
+.blobs{position:absolute;inset:0;pointer-events:none;z-index:0}
+.blobs i{position:absolute;border-radius:50%;filter:blur(2px);opacity:.35}
+.blobs i:nth-child(1){width:220px;height:220px;background:#e8b99c;right:-40px;top:20px}
+.blobs i:nth-child(2){width:120px;height:120px;background:#b9c7ae;right:180px;top:200px}
+.blobs i:nth-child(3){width:70px;height:70px;background:#d6956f;right:90px;top:-10px}
+.hero .wrap{position:relative;z-index:1}
+.wave{display:inline-block;transform-origin:70% 70%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:26px 0 30px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat b{display:block;font-family:"Iowan Old Style",Georgia,serif;font-weight:500;font-size:32px;color:var(--clay);line-height:1.1;margin-bottom:6px}
+.stat span{font-size:14px;color:var(--muted);line-height:1.45;display:block}
+.wins{list-style:none}
+.wins li{position:relative;padding:12px 0 12px 30px;border-bottom:1px dashed var(--line)}
+.wins li:before{content:"";position:absolute;left:4px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--sage)}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 30px -18px rgba(43,37,32,.35)}
+.photo{width:100%;border-radius:18px;display:block;box-shadow:0 18px 40px -22px rgba(43,37,32,.5)}
+@media(prefers-reduced-motion:no-preference){
+  .blobs i{animation:float 9s ease-in-out infinite}
+  .blobs i:nth-child(2){animation-duration:11s;animation-delay:-3s}
+  .blobs i:nth-child(3){animation-duration:7s;animation-delay:-5s}
+  .wave{animation:wave 2.4s ease-in-out 1s 2}
+  .reveal,.reveal-group>*{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in,.reveal-group.in>*{opacity:1;transform:none}
+  .reveal-group.in>*:nth-child(2){transition-delay:.08s}
+  .reveal-group.in>*:nth-child(3){transition-delay:.16s}
+  .reveal-group.in>*:nth-child(4){transition-delay:.24s}
+}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-14px,18px)}}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%,40%{transform:rotate(-8deg)}}
