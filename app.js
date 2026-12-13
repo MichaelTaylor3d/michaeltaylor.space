@@ -105,6 +105,7 @@
         if (!en.isIntersecting) return;
         var t = en.target;
         t.classList.add("in");
+        if (t.classList.contains("peak")) t.closest(".ch").classList.add("peaked");
         [].forEach.call(t.querySelectorAll("[data-count]"), countUp);
         io.unobserve(t);
       });
