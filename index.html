@@ -11,130 +11,249 @@
 <meta name="theme-color" content="#f7f2ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23b5603c'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>
+/* Motion is opt-in: only when JS runs and the reader has not asked for less. If app.js never arrives, drop it again so nothing stays hidden. */
+(function(r){if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)return;r.classList.add("anim");setTimeout(function(){if(!window.__story)r.classList.remove("anim")},2500)})(document.documentElement);
+</script>
 </head>
 <body>
-<header><div class="wrap wide"><a class="mark" href="./">Michael Taylor</a><nav><a href="#who">Who I am</a><a href="#career">Career</a><a href="#outside">Outside</a><a href="#work">Work</a></nav></div></header>
+<a class="skip" href="#family">Skip to the story</a>
+<header class="top"><div class="wrap wide"><a class="mark" href="./">Michael Taylor</a><nav aria-label="Sections"><a href="#who">Who I am</a><a href="#career">Career</a><a href="#outside">Outside</a><a href="#work">Work</a></nav></div></header>
+
+<nav class="rail" aria-label="Chapters">
+  <span class="rail-track" aria-hidden="true"><span class="rail-fill"></span></span>
+  <ol>
+    <li><a href="#hello"><span class="dot" aria-hidden="true"></span><span class="lbl">Hello</span></a></li>
+    <li><a href="#family"><span class="dot" aria-hidden="true"></span><span class="lbl">Home</span></a></li>
+    <li><a href="#who"><span class="dot" aria-hidden="true"></span><span class="lbl">Who I am</span></a></li>
+    <li><a href="#anchor"><span class="dot" aria-hidden="true"></span><span class="lbl">What anchors me</span></a></li>
+    <li><a href="#driven"><span class="dot" aria-hidden="true"></span><span class="lbl">Drive</span></a></li>
+    <li><a href="#career"><span class="dot" aria-hidden="true"></span><span class="lbl">Career</span></a></li>
+    <li><a href="#style"><span class="dot" aria-hidden="true"></span><span class="lbl">Dressed sharp</span></a></li>
+    <li><a href="#outside"><span class="dot" aria-hidden="true"></span><span class="lbl">The mountains</span></a></li>
+    <li><a href="#loves"><span class="dot" aria-hidden="true"></span><span class="lbl">What I love</span></a></li>
+    <li><a href="#values"><span class="dot" aria-hidden="true"></span><span class="lbl">Values</span></a></li>
+    <li><a href="#closing"><span class="dot" aria-hidden="true"></span><span class="lbl">Epilogue</span></a></li>
+    <li><a href="#work"><span class="dot" aria-hidden="true"></span><span class="lbl">Find my work</span></a></li>
+  </ol>
+</nav>
+
 <main>
 
-<div class="hero"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="wrap wide split">
-    <div>
+<!-- Prologue -->
+<section id="hello" class="ch hero" style="--sky:#f7f2ea;--glow:#f2d3b4">
+  <div class="wrap wide hero-grid">
+    <div class="hero-text" data-par="hero-text">
       <div class="eyebrow">Father · Builder · Business owner</div>
-      <h1>Hi, I'm Michael. <span class="wave" aria-hidden="true">👋</span></h1>
+      <h1><span data-split>Hi, I'm Michael.</span> <span class="wave" aria-hidden="true">👋</span></h1>
       <p class="lede">I build things that last: software that federal agencies depend on, companies from the ground up, and a life centered on the people I love. I'm happiest on a mountain trail, in a sharp coat, or in the kitchen feeding the people around me.</p>
       <ul class="chips">
-        <li>Father first</li><li>20+ years building software</li><li>Business owner, nearly 10 years</li><li>Hiker</li><li>Home cook</li><li>Dresses sharp</li>
+        <li>Dad of three</li><li>20+ years building software</li><li>Business owner, nearly 10 years</li><li>Hiker</li><li>Home cook</li><li>Dresses sharp</li>
       </ul>
     </div>
-    <figure class="frame tilt-r"><img src="img/hero.jpg" width="1000" height="1333" alt="Michael smiling outdoors in a navy peacoat, pine trees and blue sky behind him"></figure>
+    <div class="float" data-par="hero-photo">
+      <figure class="polaroid" style="--tilt:2.5deg"><div class="ph"><img src="img/hero.jpg" width="1000" height="1333" fetchpriority="high" alt="Michael smiling outdoors in a navy peacoat, pine trees and blue sky behind him"></div><figcaption aria-hidden="true">hello</figcaption></figure>
+    </div>
   </div>
-</div>
+  <a class="cue" href="#family"><span>Scroll</span><i aria-hidden="true"></i></a>
+</section>
 
-<section id="family"><div class="wrap">
-  <div class="eyebrow">What matters most</div>
-  <h2>Family comes first.</h2>
-  <p>I love my family. I love my kids, and being their dad is the most important thing I do. I love caring for the people in my life, whether that's a home-cooked meal, a long conversation, or simply being there when it counts.</p>
-  <p>I'm not perfect. Sometimes I make mistakes, but I own them, and I work to be a little better every single day.</p>
-</div></section>
-
-<section id="who"><div class="wrap">
-  <div class="eyebrow">Who I am</div>
-  <h2>A quiet mind that runs deep.</h2>
-  <p>I'm an introvert at heart. I think on a very deep level, sometimes in ways that are hard to put into words for other people. I'm working hard on that: on opening up, on saying what I feel instead of only thinking it, and on letting people all the way in.</p>
-  <p>If you're patient with the quiet, you'll find someone who listens closely, notices the small things, and means every word.</p>
-</div></section>
-
-<section id="driven"><div class="wrap wide split flip">
-  <figure class="frame tilt-l"><img src="img/drive.jpg" width="1000" height="1333" loading="lazy" alt="Michael at sunset on a hilltop, golden sky behind him"></figure>
-  <div>
-    <div class="eyebrow">What drives me</div>
-    <h2>I don't know how to give up.</h2>
-    <p>I'm very driven and very goal oriented. When I commit to something, I put everything I have into it, whether that's a hard engineering problem, a company I'm building, or the people I love.</p>
-    <p>That stubborn streak is behind most of what I'm proudest of. And when I get something wrong, it's why I keep going until I get it right.</p>
+<!-- Chapter 1 -->
+<section id="family" class="ch talk heart" style="--sky:#f6e5d3;--glow:#f0c29c">
+  <div class="wrap">
+    <p class="chap"><span class="n">Chapter 1</span> <span class="t">Home</span></p>
+    <div class="eyebrow">What matters most</div>
+    <h2 data-split>Family comes first.</h2>
+    <p class="beat line" data-split>I love my family.</p>
+    <p class="beat line" data-split>I have two girls and a boy.</p>
+    <p class="beat line hero-line" data-split>For my girls, I want to be a rock in their lives, their superhero, their emotional anchor: making sure they always know Daddy is there.</p>
+    <p class="beat line hero-line" data-split>For my son, I want to teach him what it means to be a strong, reliable man.</p>
+    <p class="beat line accent" data-split>Being their dad is the most important goal in my life.</p>
+    <p class="beat line" data-split>I love caring for the people in my life, whether that's a home-cooked meal, a long conversation, or simply being there when it counts.</p>
+    <p class="beat line" data-split>I'm not perfect. Sometimes I make mistakes, but I own them, and I work to be a little better every single day.</p>
   </div>
-</div></section>
+</section>
 
-<section id="career"><div class="wrap wide split">
-  <div>
-    <div class="eyebrow">Career</div>
-    <h2>Twenty years of building things that matter</h2>
-    <p>I've spent more than two decades writing software, on systems real people depend on. For nearly ten years I've also been a business owner, and some of those years have been really great ones.</p>
+<!-- Chapter 2 -->
+<section id="who" class="ch talk" style="--sky:#e5e7e6;--glow:#c9d3d6">
+  <div class="wrap">
+    <p class="chap"><span class="n">Chapter 2</span> <span class="t">Who I am</span></p>
+    <div class="eyebrow">Who I am</div>
+    <h2 data-split>A quiet mind that runs deep.</h2>
+    <p class="beat line" data-split>I'm an introvert at heart.</p>
+    <p class="beat line" data-split>I think on a very deep level, sometimes in ways that are hard to put into words for other people.</p>
+    <p class="beat line" data-split>I'm working hard on that: on opening up, on saying what I feel instead of only thinking it, and on letting people all the way in.</p>
+    <p class="beat line accent" data-split>If you're patient with the quiet, you'll find someone who listens closely, notices the small things, and means every word.</p>
   </div>
-  <figure class="frame tilt-r small"><img src="img/career.jpg" width="1000" height="1333" loading="lazy" alt="Michael in a grey sweater over a blue collared shirt"></figure>
-</div>
-<div class="wrap">
-  <div class="stats reveal">
-    <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>years building software</span></div>
-    <div class="stat"><b data-count="100000" data-suffix="+">100,000+</b><span>disability cases on a federal system I helped build</span></div>
-    <div class="stat"><b data-count="2" data-prefix="$" data-suffix="M+">$2M+</b><span>in GPU infrastructure at a company I co-founded</span></div>
-    <div class="stat"><b data-count="1" data-prefix="$" data-suffix="M+">$1M+</b><span>revenue in that company's first year</span></div>
+</section>
+
+<!-- Chapter 3 -->
+<section id="anchor" class="ch talk" style="--sky:#f1e8da;--glow:#f6d79e">
+  <div class="wrap">
+    <p class="chap"><span class="n">Chapter 3</span> <span class="t">What anchors me</span></p>
+    <div class="eyebrow">Faith and character</div>
+    <h2 data-split>What anchors me.</h2>
+    <p class="beat line" data-split>I do my best to be selfless, to be honest, and to do the right thing.</p>
+    <p class="beat line" data-split>I lean on Jesus for strength.</p>
+    <p class="beat line" data-split>Life can be hard, but it can be pretty great too.</p>
+    <p class="beat line accent" data-split>Jesus and my family help anchor me to what matters.</p>
   </div>
-  <ul class="wins">
-    <li class="reveal"><b>Department of Homeland Security.</b> Built simulation tools used to analyze US border crossings and ports of entry.</li>
-    <li class="reveal"><b>Social Security Administration.</b> Core engineer on the system that processes disability cases nationwide.</li>
-    <li class="reveal"><b>World Bank.</b> Lead architect of a carbon registry the World Bank adopted.</li>
-    <li class="reveal"><b>Founder.</b> Started my own consulting company in 2018, then co-founded Pantheon Compute, a GPU cloud with 940+ graphics cards.</li>
-    <li class="reveal"><b>Chief Technology Officer.</b> Led engineering at Silicon Network and brought AI-first development to the whole team.</li>
-    <li class="reveal"><b>Inventor.</b> Created the DIG Protocol, a decentralized network for hosting apps and data.</li>
-    <li class="reveal"><b>Award winner.</b> Built the app that won Best App in Baltimore in 2013.</li>
-  </ul>
-  <p class="more">The full story is at <a href="https://michaeltaylor.dev">michaeltaylor.dev</a>.</p>
-</div></section>
+</section>
 
-<section id="style"><div class="wrap wide split flip">
-  <figure class="frame tilt-l"><img src="img/sharp.jpg" width="1000" height="1333" loading="lazy" alt="Michael in a navy peacoat and black scarf, smiling, among pine trees"></figure>
-  <div>
-    <div class="eyebrow">Dressed sharp</div>
-    <h2>I like to show up looking my best.</h2>
-    <p>I love to dress up, as sharp as I possibly can: a good coat, the right shoes, everything put together. Give me a reason to get dressed up and a place worth showing off the wardrobe, and I'm there.</p>
+<!-- Chapter 4 -->
+<section id="driven" class="ch gold" style="--sky:#f3d49c;--glow:#ef9f5c">
+  <div class="sun" aria-hidden="true" data-par="sun"></div>
+  <div class="wrap wide scene flip">
+    <div class="stick"><div class="float" data-par="photo">
+      <figure class="polaroid" style="--tilt:-3deg"><div class="ph"><img src="img/drive.jpg" width="1000" height="1333" loading="lazy" alt="Michael at sunset on a hilltop, golden sky behind him"></div><figcaption aria-hidden="true">golden hour</figcaption></figure>
+    </div></div>
+    <div class="text">
+      <p class="chap"><span class="n">Chapter 4</span> <span class="t">Drive</span></p>
+      <div class="eyebrow">What drives me</div>
+      <h2 data-split>I don't know how to give up.</h2>
+      <p class="beat big" data-split>My life has had its ups and downs. But I've always pushed through.</p>
+      <p class="beat big" data-split>When I trip, I get back up, every time. I don't know how to stop, and I don't know how to give up.</p>
+      <p class="beat">I'm very driven and very goal oriented. When I commit to something, I put everything I have into it, whether that's a hard engineering problem, a company I'm building, or the people I love.</p>
+      <p class="beat">That stubborn streak is behind most of what I'm proudest of. And when I get something wrong, it's why I keep going until I get it right.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="outside"><div class="wrap wide split">
-  <div>
-    <div class="eyebrow">The mountains</div>
-    <h2>Where I go to ground myself.</h2>
-    <p>I love hiking in the mountains. Up on a trail, with a long view and nothing to fix, is where I slow down, clear my head, and remember what matters.</p>
-    <p>It's always better with company, and I'd love someone to share the trail with.</p>
+<!-- Chapter 4 -->
+<section id="career" class="ch" style="--sky:#f0e2d0;--glow:#e3b892">
+  <div class="wrap wide scene">
+    <div class="text">
+      <p class="chap"><span class="n">Chapter 5</span> <span class="t">Career</span></p>
+      <div class="eyebrow">Career</div>
+      <h2 data-split>Twenty years of building things that matter</h2>
+      <p class="beat">I've spent more than two decades writing software, on systems real people depend on.</p>
+      <p class="beat">For nearly ten years I've also been a business owner, and some of those years have been really great ones.</p>
+      <div class="stats beat">
+        <div class="stat"><b data-count="20" data-suffix="+">20+</b><span>years building software</span></div>
+        <div class="stat"><b data-count="100000" data-suffix="+">100,000+</b><span>disability cases on a federal system I helped build</span></div>
+        <div class="stat"><b data-count="2" data-prefix="$" data-suffix="M+">$2M+</b><span>in GPU infrastructure at a company I co-founded</span></div>
+        <div class="stat"><b data-count="1" data-prefix="$" data-suffix="M+">$1M+</b><span>revenue in that company's first year</span></div>
+      </div>
+      <ol class="tl">
+        <li><b>Department of Homeland Security.</b> Built simulation tools used to analyze US border crossings and ports of entry.</li>
+        <li><b>Social Security Administration.</b> Core engineer on the system that processes disability cases nationwide.</li>
+        <li><b>World Bank.</b> Lead architect of a carbon registry the World Bank adopted.</li>
+        <li><b>Founder.</b> Started my own consulting company in 2018, then co-founded Pantheon Compute, a GPU cloud with 940+ graphics cards.</li>
+        <li><b>Chief Technology Officer.</b> Led engineering at Silicon Network and brought AI-first development to the whole team.</li>
+        <li><b>Inventor.</b> Created the DIG Protocol, a decentralized network for hosting apps and data.</li>
+        <li><b>Award winner.</b> Built the app that won Best App in Baltimore in 2013.</li>
+      </ol>
+      <p class="more beat">The full story is at <a href="https://michaeltaylor.dev">michaeltaylor.dev</a>.</p>
+    </div>
+    <div class="stick"><div class="float" data-par="photo">
+      <figure class="polaroid" style="--tilt:2deg"><div class="ph"><img src="img/career.jpg" width="1000" height="1333" loading="lazy" alt="Michael in a grey sweater over a blue collared shirt"></div><figcaption aria-hidden="true">at work</figcaption></figure>
+    </div></div>
   </div>
-  <figure class="frame tilt-r"><img src="img/trail.jpg" width="1000" height="1333" loading="lazy" alt="Michael on a mountain trail, trees and a wide sky behind him"></figure>
-</div></section>
+</section>
 
-<section id="loves"><div class="wrap">
-  <div class="eyebrow">What I love doing</div>
-  <h2>Cooking, and building things.</h2>
-  <p><strong>Cooking.</strong> Feeding people is one of my favorite ways to take care of them. Give me a kitchen and a few hours and I'm happy.</p>
-  <p><strong>Building things.</strong> I've been writing software for over twenty years, and I still get excited about it. These days a lot of that energy goes into AI research: trying to understand how minds work by building one, piece by piece.</p>
-</div></section>
-
-<section id="values"><div class="wrap">
-  <div class="eyebrow">What I live by</div>
-  <h2>Four things I try to get right</h2>
-  <div class="values reveal-group">
-    <div class="card"><h3>Family</h3><p>Being a present, loving father is at the center of everything else.</p></div>
-    <div class="card"><h3>Care</h3><p>Looking after the people around me, and showing it in small, everyday ways.</p></div>
-    <div class="card"><h3>Growth</h3><p>Owning my mistakes and working to improve myself every day.</p></div>
-    <div class="card"><h3>Commitment</h3><p>Putting everything I have into everything I do, and never giving up.</p></div>
+<!-- Chapter 5 -->
+<section id="style" class="ch dark" style="--sky:#2a2320;--glow:#6b4330">
+  <div class="wrap wide scene flip">
+    <div class="stick"><div class="float" data-par="photo">
+      <figure class="polaroid shine" style="--tilt:-2deg"><div class="ph"><img src="img/sharp.jpg" width="1000" height="1333" loading="lazy" alt="Michael in a navy peacoat and black scarf, smiling, among pine trees"><i class="glint" aria-hidden="true"></i></div><figcaption aria-hidden="true">dressed up</figcaption></figure>
+    </div></div>
+    <div class="text">
+      <p class="chap"><span class="n">Chapter 6</span> <span class="t">Dressed sharp</span></p>
+      <div class="eyebrow">Dressed sharp</div>
+      <h2 data-split>I like to show up looking my best.</h2>
+      <p class="beat">I love to dress up, as sharp as I possibly can: a good coat, the right shoes, everything put together.</p>
+      <p class="beat">Give me a reason to get dressed up and a place worth showing off the wardrobe, and I'm there.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="work"><div class="wrap">
-  <div class="eyebrow">My work</div>
-  <h2>Where to find what I make</h2>
-  <ul class="links">
-    <li><a href="https://michaeltaylor.dev"><span class="t">michaeltaylor.dev</span><span class="d">My career and projects as a software engineer</span></a></li>
-    <li><a href="https://noesisproject.ai"><span class="t">Noesis Project</span><span class="d">My research journal on AI and the mind</span></a></li>
-    <li><a href="https://taylordigitalservices.llc"><span class="t">Taylor Digital Services</span><span class="d">My consulting company</span></a></li>
-    <li><a href="https://dig.net"><span class="t">DIG Network</span><span class="d">A decentralized network I created</span></a></li>
-    <li><a href="https://www.linkedin.com/in/michaeltaylordev"><span class="t">LinkedIn</span><span class="d">The professional version of me</span></a></li>
-  </ul>
-</div></section>
+<!-- Chapter 6 -->
+<section id="outside" class="ch dark mountains" style="--sky:#2c4054;--glow:#c98a66">
+  <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <svg class="trail" aria-hidden="true" viewBox="0 0 300 1200" preserveAspectRatio="xMidYMid slice"><path class="trail-bg" d="M150 0 C 60 90, 250 170, 170 270 S 40 420, 140 520 S 270 650, 180 760 S 40 900, 130 1000 S 230 1130, 160 1200"/><path class="trail-line" pathLength="1" d="M150 0 C 60 90, 250 170, 170 270 S 40 420, 140 520 S 270 650, 180 760 S 40 900, 130 1000 S 230 1130, 160 1200"/><circle class="trail-dot" r="7" cx="150" cy="0"/></svg>
+  <div class="wrap wide scene">
+    <div class="text">
+      <p class="chap"><span class="n">Chapter 7</span> <span class="t">The mountains</span></p>
+      <div class="eyebrow">The mountains</div>
+      <h2 data-split>Where I go to ground myself.</h2>
+      <p class="beat">I love hiking in the mountains.</p>
+      <p class="beat">Up on a trail, with a long view and nothing to fix, is where I slow down, clear my head, and remember what matters.</p>
+      <p class="beat">It's always better with company, and I'd love someone to share the trail with.</p>
+    </div>
+    <div class="stick"><div class="float" data-par="photo">
+      <figure class="polaroid" style="--tilt:3deg"><div class="ph"><img src="img/trail.jpg" width="1000" height="1333" loading="lazy" alt="Michael on a mountain trail, trees and a wide sky behind him"></div><figcaption aria-hidden="true">up the trail</figcaption></figure>
+    </div></div>
+  </div>
+  <svg class="ridges" aria-hidden="true" viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <defs><linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2836"/><stop offset=".75" stop-color="#1b2836" stop-opacity=".9"/><stop offset="1" stop-color="#1b2836" stop-opacity="0"/></linearGradient></defs>
+    <path class="r1" data-par="r1" fill="#4a6178" d="M0 170 C80 150 110 100 170 95 S260 150 330 120 S420 55 480 60 S590 140 680 130 S800 70 870 75 S990 150 1080 120 S1210 60 1280 80 S1400 140 1440 135 L1440 320 L0 320Z"/>
+    <path class="r2" data-par="r2" fill="#34495e" d="M0 215 C90 200 150 160 230 165 S360 215 450 200 S580 150 660 160 S800 220 900 205 S1030 160 1120 170 S1270 215 1350 200 S1420 185 1440 190 L1440 320 L0 320Z"/>
+    <path class="r3" data-par="r3" fill="url(#rf)" d="M0 255 C120 240 200 215 300 222 S470 262 580 250 S760 212 880 222 S1060 262 1180 252 S1360 225 1440 235 L1440 320 L0 320Z"/>
+  </svg>
+</section>
 
-<section class="closing"><div class="wrap">
-  <blockquote>Sometimes I make mistakes, but I work to improve myself every day.</blockquote>
-</div></section>
+<!-- Chapter 7 -->
+<section id="loves" class="ch" style="--sky:#f3dcc0;--glow:#eaa66c">
+  <div class="wrap">
+    <p class="chap"><span class="n">Chapter 8</span> <span class="t">What I love</span></p>
+    <div class="eyebrow">What I love doing</div>
+    <h2 data-split>Cooking, and building things.</h2>
+    <div class="loves">
+      <div class="love beat">
+        <svg class="doodle" aria-hidden="true" viewBox="0 0 64 64"><path pathLength="1" d="M10 34 h44 v6 a14 14 0 0 1 -14 14 h-16 a14 14 0 0 1 -14 -14 z M54 37 h6 M22 26 c-3 -5 3 -7 0 -12 M32 26 c-3 -5 3 -7 0 -12 M42 26 c-3 -5 3 -7 0 -12"/></svg>
+        <p><strong>Cooking.</strong> Feeding people is one of my favorite ways to take care of them. Give me a kitchen and a few hours and I'm happy.</p>
+      </div>
+      <div class="love beat">
+        <svg class="doodle" aria-hidden="true" viewBox="0 0 64 64"><path pathLength="1" d="M22 18 L8 32 L22 46 M42 18 L56 32 L42 46 M37 12 L27 52"/></svg>
+        <p><strong>Building things.</strong> I've been writing software for over twenty years, and I still get excited about it. These days a lot of that energy goes into AI research: trying to understand how minds work by building one, piece by piece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Chapter 8 -->
+<section id="values" class="ch" style="--sky:#e4e8da;--glow:#bccbb0">
+  <div class="wrap">
+    <p class="chap"><span class="n">Chapter 9</span> <span class="t">Values</span></p>
+    <div class="eyebrow">What I live by</div>
+    <h2 data-split>Six things I try to get right</h2>
+    <div class="values">
+      <div class="card" style="--r:-2.5deg"><h3>Family</h3><p>Being a rock for my kids, and showing my son what a reliable man looks like.</p></div>
+      <div class="card" style="--r:1.8deg"><h3>Faith</h3><p>Leaning on Jesus for strength, and letting faith and family anchor me.</p></div>
+      <div class="card" style="--r:-1.4deg"><h3>Care</h3><p>Looking after the people around me, and showing it in small, everyday ways.</p></div>
+      <div class="card" style="--r:2.2deg"><h3>Honesty</h3><p>Being selfless, honest, and doing the right thing.</p></div>
+      <div class="card" style="--r:-1.2deg"><h3>Growth</h3><p>Owning my mistakes and working to improve myself every day.</p></div>
+      <div class="card" style="--r:2.4deg"><h3>Commitment</h3><p>Putting everything I have into everything I do, and never giving up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Epilogue -->
+<section id="closing" class="ch dark closing" style="--sky:#6a3324;--glow:#c8693f">
+  <div class="wrap">
+    <p class="chap"><span class="n">Epilogue</span></p>
+    <blockquote data-split>Sometimes I make mistakes, but I work to improve myself every day.</blockquote>
+  </div>
+</section>
+
+<!-- Where to find me -->
+<section id="work" class="ch dark find" style="--sky:#40241c;--glow:#8a4a30">
+  <div class="wrap">
+    <div class="findcard beat">
+      <div class="eyebrow">My work</div>
+      <h2>Where to find what I make</h2>
+      <ul class="links">
+        <li><a href="https://michaeltaylor.dev"><span class="t">michaeltaylor.dev</span><span class="d">My career and projects as a software engineer</span></a></li>
+        <li><a href="https://noesisproject.ai"><span class="t">Noesis Project</span><span class="d">My research journal on AI and the mind</span></a></li>
+        <li><a href="https://taylordigitalservices.llc"><span class="t">Taylor Digital Services</span><span class="d">My consulting company</span></a></li>
+        <li><a href="https://dig.net"><span class="t">DIG Network</span><span class="d">A decentralized network I created</span></a></li>
+        <li><a href="https://www.linkedin.com/in/michaeltaylordev"><span class="t">LinkedIn</span><span class="d">The professional version of me</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <footer><div class="wrap">© 2026 Michael Taylor</div></footer>
+</section>
 </main>
-<footer><div class="wrap">© 2026 Michael Taylor</div></footer>
 <script src="app.js" defer></script>
 </body>
 </html>
